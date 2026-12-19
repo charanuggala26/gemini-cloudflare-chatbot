@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101114">
+  <title>Gemini Chat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Gemini Chat home">
+        <span class="brand-mark">✦</span>
+        <span><strong>Gemini Chat</strong><small>Personal AI assistant</small></span>
+      </a>
+      <button class="icon-button" id="newChatButton" type="button" title="Start a new chat" aria-label="Start a new chat">＋</button>
+    </header>
+
+    <main class="chat-area" id="chatArea" aria-live="polite">
+      <section class="welcome" id="welcome">
+        <div class="welcome-mark">✦</div>
+        <h1>How can I help?</h1>
+        <p>Ask a question, explore an idea, or work through a problem.</p>
+        <div class="suggestions">
+          <button class="suggestion" type="button" data-prompt="Explain how the internet works in simple terms.">Explain a concept</button>
+          <button class="suggestion" type="button" data-prompt="Give me a practical plan to learn JavaScript.">Make a learning plan</button>
+          <button class="suggestion" type="button" data-prompt="Help me brainstorm a useful small project.">Brainstorm an idea</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="composer-wrap">
+      <form id="chatForm" class="composer">
+        <textarea id="userInput" rows="1" maxlength="12000" placeholder="Message Gemini..." aria-label="Message Gemini" required></textarea>
+        <button id="sendButton" class="send-button" type="submit" aria-label="Send message">↑</button>
+      </form>
+      <p class="fine-print">AI can make mistakes. Check important information.</p>
+      <p class="status" id="status" role="status"></p>
+    </footer>
+  </div>
+  <script src="/script.js" defer></script>
+</body>
+</html>
